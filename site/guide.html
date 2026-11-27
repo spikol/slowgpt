@@ -19,18 +19,33 @@
       <h1><a href="./">slowGPT</a></h1>
       <p>Student guide</p>
     </div>
-    <a class="navlink" href="./">Back to search</a>
+    <nav class="nav">
+      <a class="navlink" id="lang" href="guide.html?lang=da" lang="da">Dansk</a>
+      <a class="navlink" id="back" href="./">Back to search</a>
+    </nav>
   </header>
   <article id="doc" class="doc">Loading…</article>
 
   <script type="module">
-    // Shows guide.md, a copy of STUDENT_GUIDE.md made by `npm run build-index`.
+    // Shows guide.md or guide_da.md (?lang=da): copies of STUDENT_GUIDE.md and
+    // STUDENT_GUIDE_da.md made by `npm run build-index`.
     import { marked } from 'https://cdn.jsdelivr.net/npm/marked@18.3.0/+esm';
     import DOMPurify from 'https://cdn.jsdelivr.net/npm/dompurify@3.5.0/+esm';
 
     const doc = document.getElementById('doc');
+    const danish = new URLSearchParams(location.search).get('lang') === 'da';
+    if (danish) {
+      document.documentElement.lang = 'da';
+      document.title = 'slowGPT: guide til studerende';
+      document.querySelector('.brand p').textContent = 'Guide til studerende';
+      document.getElementById('back').textContent = 'Tilbage til søgning';
+      const link = document.getElementById('lang');
+      link.textContent = 'English';
+      link.lang = 'en';
+      link.href = 'guide.html';
+    }
     try {
-      const response = await fetch('guide.md');
+      const response = await fetch(danish ? 'guide_da.md' : 'guide.md');
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       doc.innerHTML = DOMPurify.sanitize(marked.parse(await response.text()));
     } catch (error) {
