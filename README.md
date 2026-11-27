@@ -28,6 +28,7 @@ browser: question ─> embedding (Transformers.js) ─> dot product with every p
 | `site/search.js` | Embedding, ranking and link code shared by the build, the tests and the page. |
 | `site/data/` | The generated index (committed). |
 | `site/content/` | Copies of the approved course files (generated, committed). Used by the built-in source viewer. |
+| `STUDENT_GUIDE.md` | The student guide. `npm run build-index` copies it to `site/guide.md`, which `site/guide.html` shows (or copy it by hand: `cp STUDENT_GUIDE.md site/guide.md`). |
 | `include.txt` | The approved list of course files. Only these are published. |
 | `exclude.txt` | Files that were reviewed and rejected (personal data, teacher notes, last year's material). |
 | `scripts/build-index.mjs` | `npm run build-index` |

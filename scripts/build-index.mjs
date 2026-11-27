@@ -263,6 +263,8 @@ function chunkFile(rel, text) {
 // ---- 3. embed and write ---------------------------------------------------
 async function main() {
   const files = sync();
+  const guide = path.join(ROOT, 'STUDENT_GUIDE.md');       // shown by site/guide.html
+  if (fs.existsSync(guide)) fs.copyFileSync(guide, path.join(ROOT, 'site', 'guide.md'));
   const chunks = files.flatMap((rel) => chunkFile(rel, fs.readFileSync(path.join(CONTENT, rel), 'utf8')));
   chunks.forEach((chunk, id) => { chunk.id = id; });
   const sizes = chunks.map((c) => words(c.text)).sort((a, b) => a - b);
