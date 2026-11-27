@@ -1,0 +1,63 @@
+# slowGPT approved file list.
+# One path per line, relative to the course repo. Only files listed here are
+# copied into site/content/ and indexed. Lines starting with # are ignored.
+# Run `npm run build-index` after editing; it also reports new course files
+# that match the rules but are in neither include.txt nor exclude.txt.
+
+# --- Admin ---
+2026_27_admin/schedule.md
+2026_27_admin/NDAB24000U Python Programming for Data Scien.md
+2026_27_admin/dk_NDAB24000U_Python_Programmering_til_Dataviden.md
+
+# --- Concepts ---
+concept_modules/collection_types.md
+concept_modules/conditionals.md
+concept_modules/data_science.md
+concept_modules/debugging.md
+concept_modules/dna_to_mrna_translation.md
+concept_modules/file_IO.md
+concept_modules/functions.md
+concept_modules/input_and_output.md
+concept_modules/loops.md
+concept_modules/matplotlib.md
+concept_modules/modules.md
+concept_modules/notebooks.md
+concept_modules/numeric_and_boolean.md
+concept_modules/numpy.md
+concept_modules/pandas.md
+concept_modules/string.md
+
+# --- Readings ---
+readings/Reading from Python Book.md
+
+# --- Lectures ---
+lectures/guides/PPDS W2 Guide.md
+lectures/week01/2_2026_w01_01A_big_intro.md
+lectures/week01/2_2026_w01_01B_getting_to_work.md
+lectures/week01/2_2026_w01_02A_KE_strings_printing_numbers.md
+lectures/week01/2_2026_w01_02B_KE_lists_and_files.md
+lectures/week01/worksheets/mon works/2026_w01_Worksheet problems.md
+lectures/week01/worksheets/weds works/2_2026_w01_wed_Worksheet problems.md
+lectures/week01/worksheets/weds works/Python Challenges.md
+lectures/week01/worksheets/weds works/w01_wed_worksheet_1_strings.md
+lectures/week01/worksheets/weds works/w01_wed_worksheet_2_numerics.md
+lectures/week01/worksheets/weds works/w01_wed_worksheet_3_lists.md
+lectures/week01/worksheets/weds works/w01_wed_worksheet_4_file_io.md
+lectures/week02/2026_w02_monday_ai_functions_loops.md
+lectures/week02/2026_w02_wednesday_conditionals_while_debug.md
+lectures/week02/worksheets/2026_w02_mon_zodiac_worksheet.md
+lectures/week02/worksheets/2026_w02_wed_Worksheet problems.md
+lectures/week03/2026_w03_monday_notebooks_tuples_dicts.md
+lectures/week03/2026_w03_wednesday_nested_loops_csv.md
+lectures/week03/2026_w03_review_cheatsheet.md
+lectures/week03/regx/2026_w03_regx_notebook_workshop.md
+lectures/week03/worksheets/2026_w03_mon_Worksheet problems.md
+lectures/week03/worksheets/2026_w03_wed_Worksheet problems.md
+lectures/week04/2026_w04_monday_helpers_main_plots.md
+lectures/week04/2026_w04_wednesday_numpy.md
+lectures/week04/worksheets/2026_w04_mon_Worksheet problems.md
+lectures/week04/worksheets/2026_w04_wed_Worksheet problems.md
+lectures/week05/2026_w05_monday_masks_bars_pandas.md
+lectures/week05/2026_w05_wednesday_pandas.md
+lectures/week05/worksheets/2026_w05_mon_Worksheet problems.md
+lectures/week05/worksheets/2026_w05_wed_Worksheet problems.md

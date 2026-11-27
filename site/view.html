@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>slowGPT: course material</title>
+  <script>
+    try {
+      const t = localStorage.getItem('slowgpt-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    } catch {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%8C%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="viewer">
+  <header class="top">
+    <div class="brand">
+      <h1><a href="./">slowGPT</a></h1>
+      <p class="path" id="path"></p>
+    </div>
+  </header>
+  <p class="notice" role="note">
+    This is a plain copy of a course file (images are left out). The official course pages take precedence.
+  </p>
+  <article id="doc" class="doc">Loading…</article>
+
+  <script type="module">
+    // Shows one approved course file from content/ and jumps to the heading in the URL (#anchor).
+    import { marked } from 'https://cdn.jsdelivr.net/npm/marked@18.3.0/+esm';
+    import DOMPurify from 'https://cdn.jsdelivr.net/npm/dompurify@3.5.0/+esm';
+    import { makeSlugger } from './search.js';
+
+    const file = new URLSearchParams(location.search).get('f') || '';
+    const doc = document.getElementById('doc');
+
+    async function show() {
+      // Only files inside content/ may be opened.
+      if (!file.endsWith('.md') || file.includes('..') || file.startsWith('/') || file.includes('\\') || file.includes(':')) {
+        doc.textContent = 'Unknown file.';
+        return;
+      }
+      document.getElementById('path').textContent = file;
+      const response = await fetch('content/' + file.split('/').map(encodeURIComponent).join('/'));
+      if (!response.ok) {
+        doc.textContent = 'This file is not part of slowGPT.';
+        return;
+      }
+      let text = (await response.text()).replace(/\r\n/g, '\n');
+      if (text.startsWith('---')) {                       // Marp front matter
+        const end = text.indexOf('\n---', 3);
+        if (end !== -1) text = text.slice(text.indexOf('\n', end + 1) + 1);
+      }
+      text = text
+        .replace(/<style[\s\S]*?<\/style>/gi, '')
+        .replace(/<!--[\s\S]*?-->/g, '')
+        .replace(/!\[[^\]]*\]\([^)]*\)/g, '');             // images are not published
+      doc.innerHTML = DOMPurify.sanitize(marked.parse(text), { FORBID_TAGS: ['img', 'style'] });
+
+      // Same anchors as the build (and as GitHub).
+      const slug = makeSlugger();
+      for (const heading of doc.querySelectorAll('h1,h2,h3,h4,h5,h6')) {
+        const text = heading.textContent.trim();
+        if (text) heading.id = slug(text);
+      }
+      const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) {
+        target.classList.add('target');
+        target.scrollIntoView({ block: 'start' });
+      }
+    }
+    show().catch((error) => { doc.textContent = `Could not load the file: ${error.message}`; });
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "model": "Xenova/multilingual-e5-small",
+  "modelKey": "e5",
+  "dtype": "q8",
+  "pooling": "mean",
+  "normalized": true,
+  "queryPrefix": "query: ",
+  "passagePrefix": "passage: ",
+  "dimensions": 384,
+  "chunks": 283,
+  "files": 50,
+  "built": "2026-11-27T14:07:46.990Z"
+}

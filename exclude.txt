@@ -1,0 +1,60 @@
+# Files that pass the path rules but were reviewed and must NOT be published
+# (personal data, internal planning, teacher notes, last year's material).
+# `npm run build-index` stops reporting anything listed here.
+2026_27_admin/2_2026_weeks1-5_balance_overview.md
+2026_27_admin/2_2026_weeks1-5_balance_overview_v2.md
+2026_27_admin/AIPAL  AIPLA.md
+2026_27_admin/Introduction to Data with Python Programming.md
+2026_27_admin/NDAB21003U Python programmering til datavidenskab.md
+2026_27_admin/TAs.md
+2026_27_admin/construct_alignV1.md
+2026_27_admin/constructive_alignment_plan_weeks1-5.md
+2026_27_admin/ta_room.md
+lectures/week01/2_2026_w01_02A_strings_printing_numbers.md
+lectures/week01/2_2026_w01_02B_lists_and_files.md
+lectures/week01/teaching_guide_and_alignment.md
+lectures/week01/w01_wednesday_comprehensive_lecture.md
+lectures/week02/week2_work/w2_dna_worksheet.md
+lectures/week02/week2_work/w2_mon_slide_work_problems.md
+lectures/week02/week2_work/w2_weds.worksheet.md
+lectures/week02/worksheets/w02_weds_work.md
+lectures/week03/2026_w03_instructor_notes.md
+lectures/week03/regx/README.md
+lectures/week04/4_keb/W51 Monday Worksheet  Danish Population Data Analysis.md
+lectures/week04/4_keb/numpy-matplotlib-tutorial.md
+lectures/week04/4_keb/ppds25_week50_wednesday_matplotlib_notebooks.md
+lectures/week04/4_keb/ppds25_week51_monday_numpy_matplotlib.md
+lectures/week04/4_keb/w51_review.md
+lectures/week04/4_keb/worksheets/w04_monday_worksheet.md
+lectures/week04/4_keb/worksheets/w04_wednesday_worksheet.md
+lectures/week04/monday_work/complex/TEACHING_GUIDE.md
+lectures/week04/w04_monday_topics_lecture.md
+lectures/week04/w04_wedensday_bonus_worksheet.md
+lectures/week04/w04_wednesday_lecture.md
+lectures/week05/anounces-1.md
+lectures/week05/review/numpy-matplotlib-slides.md
+lectures/week05/review/numpy-matplotlib-tutorial.md
+lectures/week05/review/ppds25_week51_monday_numpy_matplotlib.md
+lectures/week05/review/storage/ppds25_week51_wednesday_overview.md
+lectures/week05/review/storage/review-slides_01.md
+lectures/week05/review/storage/review-slides_02.md
+lectures/week05/review/w05_review.md
+lectures/week05/review/w05_weds_numpy_matplotlib_pandas.md
+lectures/week05/review/worksheets/w05_Monday Worksheet  Danish Population Data Analysis.md
+lectures/week05/w05_monday_lecture.md
+lectures/week05/w05_wednesday_lecture.md
+lectures/week05_5/dec_22.md
+lectures/week05_5/w5_5_dec22_lecture_oop.md
+lectures/week05_5/w5_5_reviewer.md
+lectures/week06/anounces-1.md
+lectures/week06/oldest/lecture_files/w02_mon_work_Mortality Data Analysis.md
+lectures/week06/oldest/older/annoucement.md
+lectures/week06/oldest/older/week02_monday_slides.md
+lectures/week06/oldest/older/week2_monday_slides02.md
+lectures/week06/oldest/w06_mon_data-science-slides.md
+lectures/week06/oldest/week06_weds_pandas_DS.md
+lectures/week07/previous/extra/week03_weds.md
+lectures/week07/previous/extra/week03_weds_2.md
+lectures/week07/previous/r_forrest_slides.md
+lectures/week07/previous/week07_monday_overview.md
+lectures/week07/previous/week07_weds_study.md

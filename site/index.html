@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>slowGPT</title>
+  <meta name="description" content="Search the PPDS course material by meaning. Runs entirely in your browser.">
+  <script>
+    // Apply the saved theme before the page paints.
+    try {
+      const t = localStorage.getItem('slowgpt-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    } catch {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%8C%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>slowGPT</h1>
+      <p>Search the PPDS course material by meaning, in English or Danish.</p>
+    </div>
+    <button id="theme" class="ghost" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+  </header>
+
+  <p class="notice" role="note">
+    slowGPT finds passages in the course Markdown files; it does not write answers.
+    Results can miss things. <strong>The official course pages (Absalon) take precedence.</strong>
+    Your question never leaves your computer.
+  </p>
+
+  <form id="ask" class="ask" autocomplete="off" role="search">
+    <div class="row">
+      <label class="sr" for="q">Your question</label>
+      <input id="q" type="search" placeholder="Loading…" required disabled enterkeyhint="search">
+      <button id="send" type="submit" disabled>Search</button>
+    </div>
+    <fieldset class="filter">
+      <legend>Search in</legend>
+      <label><input type="radio" name="cat" value="all" checked><span>All</span></label>
+      <label><input type="radio" name="cat" value="admin"><span>Admin</span></label>
+      <label><input type="radio" name="cat" value="lecture"><span>Lectures</span></label>
+      <label><input type="radio" name="cat" value="concept"><span>Concepts</span></label>
+      <label><input type="radio" name="cat" value="reading"><span>Readings</span></label>
+    </fieldset>
+  </form>
+
+  <section id="status" class="status" aria-live="polite">
+    <div id="status-text">Loading the course index…</div>
+    <div id="bar" class="bar" hidden><div id="bar-fill"></div></div>
+  </section>
+
+  <main id="results" class="results" aria-live="polite">
+    <p class="examples">
+      Try:
+      <button type="button" class="example">What is the difference between a list and a tuple?</button>
+      <button type="button" class="example">How do I read a CSV file?</button>
+      <button type="button" class="example">Hvordan foregår eksamen?</button>
+    </p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
