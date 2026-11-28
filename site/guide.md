@@ -24,6 +24,56 @@ A question that won't work: "Solve hand-in 3 for me." slowGPT can only show you 
 
 If you see **No good match - ask a TA**, try other words. Most of the material is in English, so English questions often work better than Danish ones.
 
+## How slowGPT works
+
+slowGPT is a search engine, not a chatbot. It has no language model that writes text. It only finds passages that already exist in the course material and shows them to you.
+
+### 1. Before you visit: the course material is turned into an index
+
+The teachers pick the course files that go into slowGPT: lectures, worksheets, concept modules, the reading list, the schedule and the Absalon pages. Solutions, exam questions, MCQ answers and hand-ins are left out.
+
+A program splits each file at its headings and slide breaks into short passages of about 200-400 words. Code examples are kept in one piece. This gives a few hundred passages.
+
+Each passage is then given to a small *embedding model*. The model turns the text into a list of 384 numbers that describes what the passage is about. All these lists are saved in one file: the index.
+
+### 2. When you open the page
+
+Your browser downloads three things:
+
+- the passages and the index (about 1 MB)
+- the embedding model (about 120 MB, first visit only; after that your browser keeps a copy)
+- the code that runs the model
+
+Everything then runs on your own computer or phone. There is no slowGPT server.
+
+### 3. When you search
+
+1. The same embedding model turns your question into 384 numbers.
+2. slowGPT compares your question with every passage and gives each one a match score. A higher score means the meaning is closer.
+3. You see the six passages with the highest scores, each with a link to the full page.
+4. If even the best score is below 0.82, slowGPT shows "No good match - ask a TA" instead of guessing.
+
+The scores are close together: even unrelated text scores about 0.80, and a good match scores about 0.84-0.90. So 0.80 is not a good match.
+
+If you choose Admin, Lectures, Concepts or Readings, only passages from that part of the course are compared.
+
+### What is an embedding?
+
+An embedding is a list of numbers that stands for the meaning of a piece of text. slowGPT uses 384 numbers for each passage.
+
+You can think of the numbers as coordinates on a map. Texts that mean similar things land close together, even if they use different words. "How do I read a CSV file?" lands near a slide about `csv.reader`, and far from the exam rules. To search, slowGPT puts your question on the same map and shows the passages that are closest to it.
+
+### Is that an LLM?
+
+Partly. The embedding model is a *language model*, and it is built with the same technology as ChatGPT and Claude: a neural network called a transformer, trained on a very large amount of text. That training is how it learned that "deadline" and "due date" mean almost the same thing, in both English and Danish.
+
+There are two important differences:
+
+- **It reads, but it does not write.** A chatbot LLM predicts the next word, again and again, to produce an answer. The embedding model only reads your text and returns the 384 numbers. It cannot produce a sentence, so it cannot make up an answer.
+- **It is small.** It has about 118 million parameters. Chatbot LLMs have many billions. That is why it can run inside your browser, and why your question never needs to leave your computer.
+
+So slowGPT uses the "understanding" half of the technology behind chatbots, without the "writing" half. Everything you read in the results was written by your teachers.
+
 ## Benefits
 
 - **Find where a concept was explained.** You get the lecture slide or concept module, with the week it belongs to.

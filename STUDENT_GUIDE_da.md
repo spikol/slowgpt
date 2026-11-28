@@ -24,6 +24,56 @@ Et spørgsmål, der ikke virker: "Løs aflevering 3 for mig." slowGPT kan kun vi
 
 Hvis du ser **No good match - ask a TA**, så prøv med andre ord. Det meste af materialet er på engelsk, så engelske spørgsmål virker ofte bedre end danske.
 
+## Sådan virker slowGPT
+
+slowGPT er en søgemaskine, ikke en chatbot. Det har ingen sprogmodel, der skriver tekst. Det finder kun tekststykker, der allerede står i kursusmaterialet, og viser dem til dig.
+
+### 1. Før du besøger siden: kursusmaterialet bliver til et indeks
+
+Underviserne vælger de kursusfiler, der kommer med i slowGPT: forelæsninger, opgaveark, konceptmoduler, læselisten, kursusplanen og Absalon-siderne. Løsninger, eksamensopgaver, svar på MCQ'er og afleveringer er ikke med.
+
+Et program deler hver fil ved overskrifter og slideskift i korte tekststykker på ca. 200-400 ord. Kodeeksempler bliver holdt samlet. Det giver nogle få hundrede tekststykker.
+
+Hvert tekststykke bliver derefter givet til en lille *embedding-model*. Modellen laver teksten om til en liste med 384 tal, der beskriver, hvad tekststykket handler om. Alle listerne bliver gemt i én fil: indekset.
+
+### 2. Når du åbner siden
+
+Din browser henter tre ting:
+
+- tekststykkerne og indekset (ca. 1 MB)
+- embedding-modellen (ca. 120 MB, kun første gang; derefter gemmer din browser en kopi)
+- koden, der kører modellen
+
+Derefter kører alt på din egen computer eller telefon. Der er ingen slowGPT-server.
+
+### 3. Når du søger
+
+1. Den samme embedding-model laver dit spørgsmål om til 384 tal.
+2. slowGPT sammenligner dit spørgsmål med alle tekststykker og giver hvert af dem en match-score. En højere score betyder, at betydningen ligger tættere på.
+3. Du ser de seks tekststykker med de højeste scorer, hvert med et link til hele siden.
+4. Hvis selv den bedste score er under 0,82, viser slowGPT "No good match - ask a TA" i stedet for at gætte.
+
+Scorerne ligger tæt på hinanden: selv tekst, der ikke har noget med spørgsmålet at gøre, får ca. 0,80, og et godt match får ca. 0,84-0,90. Så 0,80 er ikke et godt match.
+
+Hvis du vælger Admin, Lectures, Concepts eller Readings, bliver kun tekststykker fra den del af kurset sammenlignet.
+
+### Hvad er en embedding?
+
+En embedding er en liste med tal, der står for betydningen af et stykke tekst. slowGPT bruger 384 tal til hvert tekststykke.
+
+Du kan tænke på tallene som koordinater på et kort. Tekster, der betyder noget lignende, lander tæt på hinanden, også selvom de bruger forskellige ord. "How do I read a CSV file?" lander tæt på et slide om `csv.reader` og langt fra eksamensreglerne. Når du søger, sætter slowGPT dit spørgsmål på det samme kort og viser de tekststykker, der ligger tættest på.
+
+### Er det en LLM?
+
+Delvist. Embedding-modellen er en *sprogmodel*, og den er bygget med den samme teknologi som ChatGPT og Claude: et neuralt netværk, der kaldes en transformer, og som er trænet på en meget stor mængde tekst. Gennem den træning har den lært, at "deadline" og "due date" betyder næsten det samme, både på engelsk og dansk.
+
+Der er to vigtige forskelle:
+
+- **Den læser, men den skriver ikke.** En chatbot-LLM forudsiger det næste ord, igen og igen, for at lave et svar. Embedding-modellen læser kun din tekst og giver de 384 tal tilbage. Den kan ikke lave en sætning, så den kan ikke finde på et svar.
+- **Den er lille.** Den har ca. 118 millioner parametre. Chatbot-LLM'er har mange milliarder. Derfor kan den køre i din browser, og derfor behøver dit spørgsmål aldrig at forlade din computer.
+
+slowGPT bruger altså den halvdel af teknologien bag chatbots, der "forstår", uden den halvdel, der "skriver". Alt det, du læser i resultaterne, er skrevet af dine undervisere.
+
 ## Fordele
 
 - **Find ud af, hvor et begreb blev forklaret.** Du får det slide eller konceptmodul, hvor det står, og hvilken uge det hører til.
