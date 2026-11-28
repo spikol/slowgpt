@@ -2,7 +2,7 @@
 
 ## What is slowGPT?
 
-slowGPT is a search tool for the PPDS course material. You type a question, and it shows you the passages from our lectures, worksheets, concept modules, reading list, schedule and course description that match best, each with a link to the full page.
+slowGPT is a search tool for the PPDS course material. You type a question, and it shows you the passages from our lectures, worksheets, concept modules, reading list, schedule, course description and Absalon pages (exam information, location, install guide and AI rules) that match best, each with a link to the full page.
 
 It is not a chatbot. It does not write answers or code.
 
@@ -17,6 +17,7 @@ Questions that work well:
 
 - "How do I read a CSV file?"
 - "What is a list comprehension?"
+- "How do I install Python on a Mac?"
 - "Hvordan foregår eksamen?"
 
 A question that won't work: "Solve hand-in 3 for me." slowGPT can only show you text that is already in the course material.
@@ -26,7 +27,7 @@ If you see **No good match - ask a TA**, try other words. Most of the material i
 ## Benefits
 
 - **Find where a concept was explained.** You get the lecture slide or concept module, with the week it belongs to.
-- **Look up course facts.** The schedule shows what each week covers, and the course description explains the exam format and requirements.
+- **Look up course facts.** The schedule shows what each week covers, and the Absalon pages explain the exam format and requirements, where and when we meet, how to install Python, and the rules for using AI.
 - **See the source every time.** Every result links to the full page, so you can read the context.
 - **Private.** The search runs in your browser. Your questions are not sent anywhere, and nothing you type is stored or seen by teachers or TAs.
 - **Free and always available.**
@@ -36,7 +37,7 @@ If you see **No good match - ask a TA**, try other words. Most of the material i
 
 - **Results can be wrong or outdated.** The top result is not always the best one, so look at several cards.
 - **It only knows what is in the course files.** It does not know about changes announced on Absalon or in class.
-- **Some things are not in it:** TA names, rooms, most hand-in deadlines, the hand-in descriptions, exams, hand-in solutions and MCQ answers.
+- **Some things are not in it:** TA names, most hand-in deadlines, the hand-in descriptions, exam questions, hand-in solutions and MCQ answers.
 - **It matches meaning, not facts.** It searches by meaning, not by exact words, so it can find "due date" when you ask about a "deadline". It can also show a passage that only sounds similar to your question.
 - **It can't check your code** or tell you whether your solution is correct.
 - **A good match is not the same as understanding.** Read the source and run the code yourself.
@@ -51,4 +52,4 @@ If you see **No good match - ask a TA**, try other words. Most of the material i
 
 ## Feedback
 
-Did you get a bad or confusing result? Send us your question and what you expected to find: **[CONTACT OR LINK HERE]**.
+Did you get a bad or confusing result? Send us your question and what you expected to find: <ds@di.ku.dk>.
