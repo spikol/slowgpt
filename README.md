@@ -65,10 +65,11 @@ neither list, so new material is noticed but never published by accident.
 
 A path is refused, even when it is in `include.txt`, if:
 
-- its top folder is not `2026_27_admin/`, `lectures/`, `concept_modules/` or `readings/`
+- its top folder is not `2026_27_admin/`, `abasalon/`, `lectures/`, `concept_modules/` or `readings/`
 - it is not a `.md` file
-- the path contains `solution`, `soulution`, `answer`, `key`, `mcq`, `exam` or `handin`
-- it is inside a folder named `old`, `Old`, `old_week*`, `evalulation`, `planning` or `notes`
+- the path contains `solution`, `soulution`, `answer`, `key`, `mcq` or `handin`
+- it is inside a folder named `old`, `Old`, `old_week*`, `room`, `evalulation`, `planning` or `notes`,
+  or any folder with `exam` in its name
 
 These rules only look at paths. Read a file before you add it, and check for
 personal data (phone numbers, private e-mail addresses) and worked solutions:
@@ -132,7 +133,7 @@ To add another model, add an entry to `MODELS`.
 When the best score is below the threshold, the page shows
 "No good match - ask a TA" (with the closest passages folded away).
 
-- Each model has its own `minScore` in `MODELS` (e5: 0.83, bge: 0.55), because
+- Each model has its own `minScore` in `MODELS` (e5: 0.82, bge: 0.55), because
   the models use different score ranges. e5 gives about 0.80 even for unrelated
   text, and 0.84-0.90 for good matches.
 - To override it, set `minScore` in the `config` block, for example `minScore: 0.85`.

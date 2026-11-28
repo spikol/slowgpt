@@ -58,3 +58,5 @@ lectures/week07/previous/extra/week03_weds_2.md
 lectures/week07/previous/r_forrest_slides.md
 lectures/week07/previous/week07_monday_overview.md
 lectures/week07/previous/week07_weds_study.md
+# Older copy of abasalon/2026_exam.md with different numbers (85% instead of 80%, review in week 3)
+abasalon/exam.md

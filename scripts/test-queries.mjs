@@ -19,6 +19,10 @@ const QUESTIONS = [
   'what do we cover in week 4?',
   'hvordan foregår eksamen?',
   'how do I filter rows in a pandas DataFrame?',
+  'how many questions are on the exam?',
+  'where do we meet?',
+  'how do I install Python on a Mac?',
+  'am I allowed to use ChatGPT for the hand-ins?',
   'how do I bake sourdough bread?',          // off-topic: should give "No good match"
 ];
 

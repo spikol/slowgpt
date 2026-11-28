@@ -22,12 +22,15 @@ const DATA = path.join(ROOT, 'site', 'data');
 // ---- what may ever be published -------------------------------------------
 const CATEGORIES = {            // top-level folder -> category
   '2026_27_admin': 'admin',
+  abasalon: 'admin',            // the Absalon course pages
   lectures: 'lecture',
   concept_modules: 'concept',
   readings: 'reading',
 };
-const DENY_WORDS = ['solution', 'soulution', 'answer', 'key', 'mcq', 'exam', 'handin'];
-const DENY_DIRS = [/^old$/i, /^old_week/i, /^evalulation$/i, /^planning$/i, /^notes$/i];
+const DENY_WORDS = ['solution', 'soulution', 'answer', 'key', 'mcq', 'handin'];
+// Folder names. `exam` is only refused as a folder (exam/, mock_exam/), so the
+// Absalon page that explains the exam format can be published.
+const DENY_DIRS = [/^old$/i, /^old_week/i, /^evalulation$/i, /^planning$/i, /^notes$/i, /^room$/i, /exam/i];
 
 /** Why a path must not be published, or null when it is fine. */
 function denied(rel) {

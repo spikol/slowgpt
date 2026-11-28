@@ -9,6 +9,16 @@
 2026_27_admin/NDAB24000U Python Programming for Data Scien.md
 2026_27_admin/dk_NDAB24000U_Python_Programmering_til_Dataviden.md
 
+# --- Absalon pages (shown as Admin) ---
+abasalon/2026_exam.md
+abasalon/2_2026_w01_admin.md
+abasalon/Hello World.md
+abasalon/Location.md
+abasalon/ai_guideline.md
+abasalon/A-PPDS-installs/install_v5.md
+abasalon/A-PPDS-installs/vscode_execute_in_file_dir.md
+abasalon/Data - Everything digital starts hereFunctions - Actions that do thingsVariables - Storage containersSequential Processe.md
+
 # --- Concepts ---
 concept_modules/collection_types.md
 concept_modules/conditionals.md

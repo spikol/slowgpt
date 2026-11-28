@@ -11,7 +11,7 @@ export const MODELS = {
     normalize: true,
     queryPrefix: 'query: ',      // e5 models need these prefixes
     passagePrefix: 'passage: ',
-    minScore: 0.83,              // e5 scores are high for everything (about 0.75-0.95)
+    minScore: 0.82,              // e5 scores are high for everything (about 0.75-0.95)
     size: 'about 120 MB',
   },
   // English only, about 33 MB. No prefixes.
