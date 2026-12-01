@@ -7,7 +7,7 @@
   "queryPrefix": "query: ",
   "passagePrefix": "passage: ",
   "dimensions": 384,
-  "chunks": 323,
-  "files": 58,
-  "built": "2026-11-28T10:43:58.082Z"
+  "chunks": 343,
+  "files": 59,
+  "built": "2026-12-01T13:57:36.416Z"
 }

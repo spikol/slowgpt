@@ -65,6 +65,7 @@ button.example { padding: 0.2rem 0.6rem; margin: 0.15rem 0.1rem; font-size: 0.9r
 .navlink { white-space: nowrap; font-size: 0.95rem; }
 .brand h1 { margin: 0; font-size: 1.7rem; letter-spacing: -0.02em; }
 .brand p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.brand p.version { font-size: 0.8rem; margin-bottom: 0.15rem; }
 
 .notice {
   margin: 0.6rem 0;

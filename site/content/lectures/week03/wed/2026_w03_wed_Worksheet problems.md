@@ -1,8 +1,8 @@
 # Week 03 Wednesday - Worksheet
 2 Dec 2026
 
-**Time:** about 55 minutes. Work through the core exercises **in order**.
-**Minimum path (core):** Exercises **1, 3, 4 and 5**. Exercises 3 and 4 are the patterns of Hand-in 3, Steps B and C. **If you have time:** Exercise 2, then the Challenge. Then work on **Hand-in 3, Steps B and C** (due **Monday 7 Dec at 18:00**). At **13:00** there is the **RegX workshop**.
+**Time:** about 45 minutes. Work through the core exercises **in order**.
+**Minimum path (core):** Exercises **1, 3, 4 and 5**. Exercises 3 and 4 are the patterns of Hand-in 3, Steps B and C. **If you have time:** Exercise 2, then the Challenge. Then work on **Hand-in 3, Steps B and C** (due **Monday 7 Dec at 18:00**). At **13:15** there is the **RegX workshop**.
 
 **How to work:**
 
@@ -181,4 +181,4 @@ For each one: What is the error type? What does it mean? How do you fix it? Then
 3. What does `continue` do in a loop? What would `break` do instead?
 4. Why is `table[row][column]` written with two indexes?
 
-Good luck with Hand-in 3, and see you at the RegX workshop at 13:00! 🐍
+Good luck with Hand-in 3, and see you at the RegX workshop at 13:15! 🐍

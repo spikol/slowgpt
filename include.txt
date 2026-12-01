@@ -57,12 +57,12 @@ lectures/week02/2026_w02_monday_ai_functions_loops.md
 lectures/week02/2026_w02_wednesday_conditionals_while_debug.md
 lectures/week02/worksheets/2026_w02_mon_zodiac_worksheet.md
 lectures/week02/worksheets/2026_w02_wed_Worksheet problems.md
-lectures/week03/2026_w03_monday_notebooks_tuples_dicts.md
-lectures/week03/2026_w03_wednesday_nested_loops_csv.md
+lectures/week03/mon/2026_w03_monday_notebooks_tuples_dicts.md
+lectures/week03/wed/2026_w03_wednesday_nested_loops_csv.md
 lectures/week03/2026_w03_review_cheatsheet.md
-lectures/week03/regx/2026_w03_regx_notebook_workshop.md
-lectures/week03/worksheets/2026_w03_mon_Worksheet problems.md
-lectures/week03/worksheets/2026_w03_wed_Worksheet problems.md
+lectures/week03/wed/regx/2026_w03_regx_notebook_workshop.md
+lectures/week03/mon/2026_w03_mon_Worksheet problems.md
+lectures/week03/wed/2026_w03_wed_Worksheet problems.md
 lectures/week04/2026_w04_monday_helpers_main_plots.md
 lectures/week04/2026_w04_wednesday_numpy.md
 lectures/week04/worksheets/2026_w04_mon_Worksheet problems.md
@@ -71,3 +71,4 @@ lectures/week05/2026_w05_monday_masks_bars_pandas.md
 lectures/week05/2026_w05_wednesday_pandas.md
 lectures/week05/worksheets/2026_w05_mon_Worksheet problems.md
 lectures/week05/worksheets/2026_w05_wed_Worksheet problems.md
+abasalon/2026_w03_github_and_review_practice.md
