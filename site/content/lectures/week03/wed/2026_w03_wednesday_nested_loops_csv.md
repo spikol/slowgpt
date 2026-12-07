@@ -1,6 +1,6 @@
 ---
 title: PPDS B2 W3 W
-description: Week 03 Wednesday - nested loops, CSV files, regex teaser (2026 short version)
+description: Week 03 Wednesday - nested loops, CSV files, regex (2026 short version)
 paginate: true
 marp: true
 html: true
@@ -10,6 +10,7 @@ html: true
 ## Tables: Nested Loops & CSV Files
 
 2 Dec 2026
+https://github.com/spikol/ppds2026_public/tree/main/weeks/week03
 
 ---
 
@@ -20,14 +21,15 @@ html: true
 | 09:15 | Recap: Monday, lists of lists & nested dictionaries |
 | 09:25 | **Block A:** tables and nested loops, with an exercise |
 | 10:10 | *Break (10 min)* |
-| 10:20 | **Block B:** CSV files and an exercise, then the **regex intro (20 min)** |
-| 11:05 | *Break (10 min)* |
-| 11:15 | Worksheet with the TAs (until 12:00) |
-| 13:15 | **RegX workshop**: groups, `\|`, `re.sub`, `re.compile` (required for the exam material) |
+| 10:20 | **Block B:** CSV files and an exercise |
+| 10:55 | *Break (10 min)* |
+| 11:05 | **Regex intro (20 min)** |
+| 11:30 | Worksheet with the TAs (until 12:00) |
+| 13:15 | **RegX workshop**: groups, `\|`, `re.sub`, `re.compile`  |
 
 <!--
 TIMING: 09:15-12:00 is 165 min, minus two 10 minute breaks = 145 min net.
-09:15-09:25 recap (10), 09:25-10:10 block A (45: slides about 30, exercise 15; part 5 of the exercise is optional), 10:20-11:05 block B (45: CSV slides 15 + CSV exercise 10, then regex intro 20), 11:15-12:00 worksheet (45, the first 2 minutes are the Block B recap).
+09:15-09:25 recap (10), 09:25-10:10 block A (45: slides about 30, exercise 15; parts 4-5 of the exercise are optional), 10:20-10:55 block B (35: CSV slides 15 + CSV exercise 15, 5 spare), 11:05-11:25 regex intro (20), 11:25-11:30 recap block B and Hand-in 3 status (5), 11:30-12:00 worksheet (30).
 Debugging is NOT taught here: it was taught on Wednesday in week 2. The regex basics are taught here; the 13:15 workshop assumes them and covers groups, alternatives, replacing and compiling.
 -->
 
@@ -54,11 +56,11 @@ for number, letter in pairs:
 words = {"fruit": ["apple", "pear"], "colour": ["red", "blue", "green"]}
 
 for key, value in words.items():
-    print(key, len(value))      # fruit 2     then     colour 3
+    print(key, len(value))      # fruit 2 then colour 3
 
 pairs = [(1, "a"), (2, "b")]
 for number, letter in pairs:
-    print(letter * number)      # a     then     bb
+    print(letter * number)      # a then bb why?
 ```
 
 ---
@@ -70,15 +72,15 @@ A list **inside** a list, a dictionary **inside** a dictionary. Use **two** look
 ```python
 # a list of lists: look up by POSITION
 table = [["Denmark", "Copenhagen"], ["Norway", "Oslo"]]
-print(table[1])                            # ['Norway', 'Oslo']     the whole inner list
-print(table[1][1])                         # Oslo                   row 1, then item 1
+print(table[1])                            # ['Norway', 'Oslo'] the whole inner list
+print(table[1][1])                         # Oslo row 1, then item 1
 
 # a dictionary of dictionaries: look up by NAME
 countries = {
     "Denmark": {"capital": "Copenhagen", "population": 6.0},
     "Norway": {"capital": "Oslo", "population": 5.6},
 }
-print(countries["Norway"])                 # {'capital': 'Oslo', 'population': 5.6}
+print(countries["Norway"])                 # {'capital': 'Oslo','population': 5.6}
 print(countries["Norway"]["capital"])      # Oslo
 ```
 
@@ -107,10 +109,10 @@ table = [
     [4, 5, 6],
 ]
 
-print(table[0])        # [1, 2, 3]       the first row
-print(table[1][2])     # 6               row 1, column 2
-print(len(table))      # 2               number of rows
-print(len(table[0]))   # 3               number of columns
+print(table[0])        # [1, 2, 3] the first row
+print(table[1][2])     # 6         row 1, column 2
+print(len(table))      # 2         number of rows
+print(len(table[0]))   # 3         number of columns
 ```
 
 Two indexes: first the **row**, then the **column**.
@@ -147,7 +149,7 @@ for row in table:             # outer loop: each row
     total = 0
     for value in row:         # inner loop: each value in the row
         total += value
-    print(total)              # 6   then   15
+    print(total)              # 6 then 15
 ```
 
 Row total: loop over the **values of one row**. Column total: loop over the **row numbers**:
@@ -199,7 +201,7 @@ Rebuild or change the timing: images/transpose_nested_loop.py (needs Pillow).
 
 # Your Turn: Nested Loops Practice
 
-Open **`2026_w03_wed_nested_loops_exercise.ipynb`** and work in pairs. About **15 minutes**; part 5 is optional.
+Open **`2026_w03_wed_nested_loops_exercise.ipynb`** and work in groups. About **15 minutes**; parts 4-5 is optional, comeback later today to practice...
 
 1. **Seat map:** a loop over rows, a loop over seats
 2. **Best score per student:** where does `best = 0` belong?
@@ -408,8 +410,9 @@ with open("out.csv", "r", encoding="utf-8") as file:
 ---
 
 # Your Turn: CSV Exercise
+https://github.com/spikol/ppds2026_public/tree/main/weeks/week03
 
-Put **`2026_w03_wed_csv_exercise.py`** and **`cities_exercise.csv`** in the **same folder**, and open that folder in VS Code. About **10 minutes**: finish it in the worksheet time if you are not done.
+Put **`2026_w03_wed_csv_exercise.py`** and **`cities_exercise.csv`** in the **same folder**, and open that folder in VS Code. About **15 minutes**: finish it in the worksheet time if you are not done.
 
 1. **Read:** `read_rows()` skips the comment and the empty row, keeps the header
 2. **Convert:** a list of tuples `(city, region, population)`, with `int()`
@@ -420,7 +423,7 @@ Put **`2026_w03_wed_csv_exercise.py`** and **`cities_exercise.csv`** in the **sa
 Open the CSV file in VS Code first: what do you see before the data starts?
 
 <!--
-10 minutes, pairs (the regex intro must start by 10:45; what is not finished continues in the worksheet slot). Solutions for the TAs: 2026_w03_wed_csv_exercise_solutions.py (do not share before the end).
+15 minutes, pairs (the break is at 10:55; what is not finished continues in the worksheet slot). Solutions for the TAs: 2026_w03_wed_csv_exercise_solutions.py (do not share before the end).
 The student file stops with an IndexError at part 2 until part 1 works: that is expected, tell them to read the error.
 Common mistakes: forgetting rows[1:] (ValueError on 'population'), comparing the population with a string, and writing with mode "a" so the file grows on every run.
 -->
@@ -444,7 +447,15 @@ table {
 Check where Python is looking: `import os; print(os.getcwd())`.
 
 ---
+
+![bg](../../../images/coffee_pause_01.png)
+<!-- _color: white -->
+# Break <!--fit-->
+
+---
+
 # Regular Expressions: REGX<!--fit-->
+
 ---
 
 # Why Regular Expressions?
@@ -678,17 +689,11 @@ At **13:15** the RegX workshop builds on today's basics. We will practise:
 - **Replacing** with `re.sub` and `\1`, and `re.compile`
 - **Real data:** the Hand-in 3 rows, and a training log
 
-Regex is on the **exam** and in the **week 3 quiz**, not in a hand-in. Be there, or do the self-study route on Absalon.
+The first part of Regex is on the **exam** and in the **week 3 quiz** Additional Regex at 13:15 for those interested (excluded from exam). 
 
 <!--
 1 minute. Remind them to bring a laptop with VS Code and the course folder: they will open a Jupyter notebook.
 -->
-
----
-
-![bg](../../../images/coffee_pause_01.png)
-<!-- _color: white -->
-# Break <!--fit-->
 
 ---
 
@@ -704,13 +709,14 @@ Regex is on the **exam** and in the **week 3 quiz**, not in a hand-in. Be there,
 ---
 
 # Worksheet
+https://github.com/spikol/ppds2026_public/tree/main/weeks/week03
 
-**11:15 until 12:00, with the TAs**
+**11:30 until 12:00, with the TAs**
 
 - **Core: Exercises 1, 3, 4 and 5** (3 and 4 are the hand-in patterns). Then Exercise 2 and the Challenge if you have time
 - Keep your CSV files **in the same folder** as your scripts, and open that folder in VS Code
 - **Hand-in 3 is due Monday 7 Dec at 18:00:** if you finish early, work on Steps B and C
-- **13:15: RegX workshop**
+- **13:15: optional RegX workshop** (extra regex for those interested)
 
 ---
 

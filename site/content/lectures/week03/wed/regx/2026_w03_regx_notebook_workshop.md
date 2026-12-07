@@ -25,7 +25,7 @@ Wednesday 2 Dec 2026, 13:15–14:15
 | 13:50 | **Worksheet** with the TAs | `regx_worksheet.ipynb` |
 | 14:10 | Exam-style questions, summary | these slides |
 
-The **basics** (`findall`, `search`, `match`, `sub`, sets, quantifiers, `^ $`) were taught this morning. Today is the harder part. Regular expressions are **on the exam** and in the **week 3 quiz**, not in a hand-in.
+The **basics** (`findall`, `search`, `match`, `sub`, sets, quantifiers, `^ $`) were taught this morning and are on the exam and in the **week 3 quiz**. Today is the harder part: **optional, and not on the exam**.
 
 <!--
 TIMING: 60 min. Code-alongs are typed live in regx_codealong.ipynb (the teacher's copy is regx_codealong_complete.ipynb).
@@ -127,7 +127,7 @@ Open `regx_worksheet.ipynb`, run the setup cell, and work until you see ✅.
 
 - **Core:** Exercises 1-4 (warm-up, groups, choices and anchors, validating a number plate)
 - **If you have time:** 5 (greedy and lazy), 6 (`re.sub`), 7 (the Hand-in 3 data), 8 (a training log), 9 (`re.compile`, flags, `re.split`)
-- **Before the quiz and the exam:** the self-check at the end
+- **Extra practice:** the self-check at the end (exam-style questions)
 
 Tip: when a check says ❌, add a cell with `show(your_pattern, text)` and **look** at what it matches.
 
@@ -163,9 +163,9 @@ print(re.search(r"^(cat|dog)$", "catdog"))     # None                        the
 
 ---
 
-# Could Not Attend? Self-Study Route (about 1 hour 30 minutes)
+# Skipped or Missed It? Self-Study Route (about 1 hour 30 minutes)
 
-The material is required for the exam, so cover it before the **week 3 quiz**:
+This workshop is optional and its content is **not on the exam**. The basics from the morning lecture are. Do this route if you want the harder concepts (groups, `|`, `re.sub`, `re.compile`) for your own projects:
 
 1. Read the **regex slides** of the morning lecture (`2026_w03_wednesday_nested_loops_csv.md`) and run their examples (20 min)
 2. Work through `regx_codealong.ipynb` on your own: type each cell, compare with `regx_codealong_complete.ipynb` (35 min)

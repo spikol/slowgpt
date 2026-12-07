@@ -63,12 +63,9 @@ lectures/week03/2026_w03_review_cheatsheet.md
 lectures/week03/wed/regx/2026_w03_regx_notebook_workshop.md
 lectures/week03/mon/2026_w03_mon_Worksheet problems.md
 lectures/week03/wed/2026_w03_wed_Worksheet problems.md
-lectures/week04/2026_w04_monday_helpers_main_plots.md
-lectures/week04/2026_w04_wednesday_numpy.md
-lectures/week04/worksheets/2026_w04_mon_Worksheet problems.md
-lectures/week04/worksheets/2026_w04_wed_Worksheet problems.md
-lectures/week05/2026_w05_monday_masks_bars_pandas.md
-lectures/week05/2026_w05_wednesday_pandas.md
-lectures/week05/worksheets/2026_w05_mon_Worksheet problems.md
-lectures/week05/worksheets/2026_w05_wed_Worksheet problems.md
 abasalon/2026_w03_github_and_review_practice.md
+lectures/week04/v5_2026_w04_monday_naughty_nice_STUDENT.md
+lectures/week04/v2_2026_w03_w04_review_cheatsheet.md
+lectures/week04/worksheets/v5_2026_w04_s1_mini_worksheet.md
+lectures/week04/worksheets/v5_2026_w04_s2_mini_worksheet.md
+lectures/week04/worksheets/v5_2026_w04_s3_mini_worksheet.md

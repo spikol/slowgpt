@@ -61,3 +61,43 @@ lectures/week07/previous/week07_weds_study.md
 # Older copy of abasalon/2026_exam.md with different numbers (85% instead of 80%, review in week 3)
 abasalon/exam.md
 lectures/week02/KE_2026_w02_wednesday_conditionals_while_debug.md
+lectures/week04/v5_2026_w04_monday_naughty_nice.md
+lectures/week04/v5_2026_w04_instructor_notes.md
+lectures/week04/past_ides/2026_w04_monday_helpers_main_plots.md
+lectures/week04/past_ides/2026_w04_wednesday_numpy.md
+lectures/week04/past_ides/v2_2026_w04_s1_nested_loops_csv.md
+lectures/week04/past_ides/v2_2026_w04_s2_numpy.md
+lectures/week04/past_ides/v2_2026_w04_s3_plotting.md
+lectures/week04/past_ides/v2_2026_w04_s4_shapes_filtering.md
+lectures/week04/past_ides/v2_2026_w04_s5_import_stats.md
+lectures/week04/past_ides/v2_2026_w04_s6_advanced_plots.md
+lectures/week04/past_ides/v3_2026_w04_monday_naughty_nice.md
+lectures/week04/past_ides/v3_2026_w04_wednesday_climate.md
+lectures/week04/past_ides/w04_monday_topics_lecture.md
+lectures/week04/past_ides/w04_wedensday_bonus_worksheet.md
+lectures/week04/past_ides/w04_wednesday_lecture.md
+lectures/week04/past_ides/worksheets/2026_w04_mon_Worksheet problems.md
+lectures/week04/past_ides/worksheets/2026_w04_wed_Worksheet problems.md
+lectures/week04/past_ides/worksheets/v2_2026_w04_s1_Worksheet problems.md
+lectures/week04/past_ides/worksheets/v2_2026_w04_s2_Worksheet problems.md
+lectures/week04/past_ides/worksheets/v2_2026_w04_s3_Worksheet problems.md
+lectures/week04/past_ides/worksheets/v2_2026_w04_s4_Worksheet problems.md
+lectures/week04/past_ides/worksheets/v2_2026_w04_s5_Worksheet problems.md
+lectures/week04/past_ides/worksheets/v2_2026_w04_s6_Worksheet problems.md
+lectures/week04/rework/00_alignment_table.md
+lectures/week04/rework/00_day_plan.md
+lectures/week04/rework/session1.md
+lectures/week04/rework/session2.md
+lectures/week04/rework/session3.md
+lectures/week04/rework/session4.md
+lectures/week04/rework/session5.md
+lectures/week04/rework/session6.md
+lectures/week06/epidemiology/anounces-1.md
+lectures/week06/epidemiology/oldest/lecture_files/w02_mon_work_Mortality Data Analysis.md
+lectures/week06/epidemiology/oldest/older/annoucement.md
+lectures/week06/epidemiology/oldest/older/week02_monday_slides.md
+lectures/week06/epidemiology/oldest/older/week2_monday_slides02.md
+lectures/week06/epidemiology/oldest/w06_mon_data-science-slides.md
+lectures/week06/epidemiology/oldest/week06_weds_pandas_DS.md
+lectures/week06/ideas_01.md
+lectures/week06/jupyter-notebook-hosting.md

@@ -55,11 +55,21 @@ The course repo is only read, never changed.
    `include.txt`, then run `npm run build-index`.
 3. **Remove a file:** delete its line from `include.txt` (add it to
    `exclude.txt` if it must stay out), then run `npm run build-index`.
-4. Run `npm run test-queries`, look at `git status`, then commit and push.
+4. **Hold a file until it is released** (for example next week's slides): leave
+   it in neither list. If it is already published, delete its line from
+   `include.txt` and rebuild. Each build lists it again as a reminder.
+5. **A file moved in the course repo:** the build stops with
+   `not found in the course repo`. Change the path in `include.txt`, or delete
+   the line if the file was replaced by a new version, then rebuild.
+6. Run `npm run test-queries`, look at `git status`, then commit and push.
    GitHub Actions deploys the site.
 
 The build prints every course file that passes the path rules but is in
 neither list, so new material is noticed but never published by accident.
+
+Teacher decks with answer slides stay out. Publish the `_STUDENT` copy
+instead: run `make_student_deck.py` in the course repo's week folder (for
+example `lectures/week04/`) to make one.
 
 ### Safety rules in the build
 
